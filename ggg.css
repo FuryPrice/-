@@ -1,0 +1,73 @@
+
+    :root{
+      --bg:#f5f7fb;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#2b7cff;
+      --accent-2:#00b894;
+      --radius:12px;
+      --shadow: 0 8px 30px rgba(17,24,39,0.08);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#fff 1200px);color:#071029;-webkit-font-smoothing:antialiased}
+    .container{max-width:1150px;margin:28px auto;padding:0 18px}
+
+    /* Header */
+    header{display:flex;align-items:center;gap:18px;justify-content:space-between;background:var(--card);padding:14px;border-radius:14px;box-shadow:var(--shadow)}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#6b8cff);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:20px}
+    .brand-text{display:flex;flex-direction:column}
+    .brand-text .title{font-weight:800}
+    .brand-text .sub{font-size:13px;color:var(--muted)}
+
+    /* Search & actions */
+    .search-wrap{flex:1;display:flex;justify-content:center}
+    .search{max-width:620px;display:flex;background:rgba(11,22,40,0.04);padding:8px;border-radius:10px;border:1px solid rgba(7,16,41,0.03);align-items:center;gap:8px}
+    .search input{flex:1;border:0;background:transparent;padding:10px;font-size:15px;outline:0}
+    .actions{display:flex;gap:8px;align-items:center}
+
+    .btn{background:var(--accent);color:#fff;padding:9px 12px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+    .ghost{background:transparent;border:1px solid rgba(7,16,41,0.06);padding:8px 10px;border-radius:10px;color:var(--muted);cursor:pointer}
+
+    /* Hero */
+    .hero{display:flex;gap:18px;align-items:center;margin-top:18px}
+    .hero-left{flex:1;padding:20px;background:linear-gradient(180deg,#fff,#fbfdff);border-radius:14px;box-shadow:var(--shadow)}
+    .hero-right{width:320px;min-width:220px}
+    .hero h1{margin:0;font-size:28px}
+    .hero p{margin:10px 0;color:var(--muted)}
+
+    /* Filters */
+    .filters{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+    .filter{background:transparent;border:1px solid rgba(7,16,41,0.05);padding:8px 10px;border-radius:10px;color:var(--muted);cursor:pointer}
+
+    /* Grid */
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin-top:18px}
+    .card{background:var(--card);border-radius:12px;padding:12px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
+    .thumb{height:160px;border-radius:10px;background:linear-gradient(180deg,#f3f6fb,#fff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--muted);font-size:18px}
+    .tag{font-size:12px;color:var(--muted);padding:4px 8px;border-radius:999px;border:1px solid rgba(7,16,41,0.04);display:inline-block}
+    .title{font-weight:700}
+    .price{font-weight:800;font-size:16px}
+
+    .card-actions{display:flex;gap:8px;margin-top:auto}
+
+    /* Floating cart */
+    .cart-fab{position:fixed;right:20px;bottom:20px;background:linear-gradient(90deg,var(--accent),#4c9bff);color:#fff;padding:12px 16px;border-radius:999px;box-shadow:0 18px 40px rgba(43,124,255,0.18);display:flex;gap:10px;align-items:center;cursor:pointer;z-index:60}
+    .cart-count{background:#ff6b6b;padding:4px 8px;border-radius:999px;font-weight:700;color:#fff;font-size:13px;margin-left:6px}
+
+    /* Cart panel */
+    .cart-panel{position:fixed;right:20px;bottom:80px;width:360px;max-height:70vh;overflow:auto;background:var(--card);border-radius:12px;padding:12px;box-shadow:0 26px 60px rgba(6,12,28,0.15);display:none;z-index:70}
+    .cart-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid rgba(7,16,41,0.04)}
+
+    /* footer */
+    footer{margin-top:28px;padding:18px;border-radius:12px;background:linear-gradient(180deg,#fff,#fbfdff);box-shadow:var(--shadow);display:flex;justify-content:space-between;align-items:center;color:var(--muted)}
+
+    /* responsive */
+    @media (max-width:880px){
+      .hero{flex-direction:column}
+      .hero-right{width:100%}
+      .search{max-width:100%}
+    }
+    /* small util */
+    .muted{color:var(--muted)}
+    input[type="range"]{width:160px}
